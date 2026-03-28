@@ -1,0 +1,10 @@
+[
+  {"id":1,"name":"Apple AirPods Pro","price":249.99,"img":"https://images.unsplash.com/photo-1606741965574-1fb158f24e4d?w=400","desc":"Active noise cancellation, spatial audio, adaptive transparency.","category":"electronics","stock":15,"rating":4.8},
+  {"id":2,"name":"Sony WH-1000XM5","price":349.99,"img":"https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?w=400","desc":"Industry-leading noise canceling with Auto NC Optimizer.","category":"electronics","stock":8,"rating":4.9},
+  {"id":3,"name":"Nike Air Max 270","price":129.99,"img":"https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400","desc":"Max cushioning for all-day comfort with iconic Air unit.","category":"clothing","stock":25,"rating":4.6},
+  {"id":4,"name":"Minimalist Watch","price":189.99,"img":"https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400","desc":"Swiss movement, sapphire crystal, genuine leather strap.","category":"accessories","stock":12,"rating":4.7},
+  {"id":5,"name":"MacBook Pro Stand","price":79.99,"img":"https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=400","desc":"Aluminum stand with cable management for MacBook Pro.","category":"home","stock":30,"rating":4.5},
+  {"id":6,"name":"Mechanical Keyboard","price":159.99,"img":"https://images.unsplash.com/photo-1595225476474-87563907a212?w=400","desc":"RGB backlit, tactile switches, full aluminum body.","category":"electronics","stock":18,"rating":4.7},
+  {"id":7,"name":"Leather Wallet","price":59.99,"img":"https://images.unsplash.com/photo-1627123424574-724758594e93?w=400","desc":"Full-grain leather, RFID blocking, slim profile design.","category":"accessories","stock":40,"rating":4.4},
+  {"id":8,"name":"Yoga Mat Pro","price":89.99,"img":"https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?w=400","desc":"Non-slip, eco-friendly TPE material, 6mm thick cushion.","category":"home","stock":22,"rating":4.6}
+]
